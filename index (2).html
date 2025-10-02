@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escala de Plantões - Setembro 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="title">Escala de Plantões</h1>
+            <p class="subtitle">Setembro 2025</p>
+            <div class="controls">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Buscar por profissional..." class="search-input">
+                    <button id="clearSearch" class="clear-btn">×</button>
+                </div>
+                <div class="view-controls">
+                    <button id="expandAll" class="control-btn">Expandir Todos</button>
+                    <button id="collapseAll" class="control-btn">Recolher Todos</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="legend">
+                <h3>Legenda</h3>
+                <div class="legend-items">
+                    <div class="legend-item">
+                        <span class="legend-color noturno"></span>
+                        <span>Noturno (19h às 7h)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color diurno"></span>
+                        <span>Diurno (7h às 19h)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color recepcionista"></span>
+                        <span>Recepcionista (8h às 17h)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color misto"></span>
+                        <span>Plantão Misto</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color folga"></span>
+                        <span>Folga</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="schedules-container">
+                <!-- Ailton -->
+                <details class="schedule-card" data-name="ailton">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Ailton</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="noturno" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="noturno" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Antônio -->
+                <details class="schedule-card" data-name="antonio">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Antônio</span>
+                        <span class="shift-count">15 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="noturno" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Cora -->
+                <details class="schedule-card" data-name="cora">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Cora</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="noturno" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="noturno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="misto" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="diurno" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="noturno" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Edimilson -->
+                <details class="schedule-card" data-name="edimilson">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Edimilson</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="folga" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="misto" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="noturno" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="misto" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Edivânia -->
+                <details class="schedule-card" data-name="edivania">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Edivânia</span>
+                        <span class="shift-count">13 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="folga" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Marcelo -->
+                <details class="schedule-card" data-name="marcelo">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Marcelo</span>
+                        <span class="shift-count">17 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="folga" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="diurno" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="diurno" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="diurno" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="diurno" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="noturno" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Matheus -->
+                <details class="schedule-card" data-name="matheus">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Matheus</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="folga" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="folga" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="folga" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="folga" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="diurno" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marshall's School</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Michael -->
+                <details class="schedule-card" data-name="michael">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Michael</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="diurno" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="diurno" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="diurno" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Marçal Tower</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="noturno" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="noturno" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Noturno: 19h às 7h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Tassiana -->
+                <details class="schedule-card" data-name="tassiana">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Tassiana</span>
+                        <span class="shift-count">23 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="recepcionista" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="recepcionista" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="recepcionista" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Plataforma Arena G7</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="recepcionista" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="recepcionista" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="recepcionista" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Recepcionista: 8h às 17h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <!-- Vinicius -->
+                <details class="schedule-card" data-name="vinicius">
+                    <summary class="schedule-summary">
+                        <span class="professional-name">Vinicius</span>
+                        <span class="shift-count">16 plantões</span>
+                        <span class="expand-icon">▼</span>
+                    </summary>
+                    <div class="schedule-content">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sab</th><th>Dom</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="folga" data-day="1">
+                                        <div class="day-number">1</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="2">
+                                        <div class="day-number">2</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="3">
+                                        <div class="day-number">3</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="4">
+                                        <div class="day-number">4</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="5">
+                                        <div class="day-number">5</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="6">
+                                        <div class="day-number">6</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="7">
+                                        <div class="day-number">7</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="8">
+                                        <div class="day-number">8</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="9">
+                                        <div class="day-number">9</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="10">
+                                        <div class="day-number">10</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="diurno" data-day="11">
+                                        <div class="day-number">11</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="12">
+                                        <div class="day-number">12</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="13">
+                                        <div class="day-number">13</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="14">
+                                        <div class="day-number">14</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="15">
+                                        <div class="day-number">15</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="16">
+                                        <div class="day-number">16</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="17">
+                                        <div class="day-number">17</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="18">
+                                        <div class="day-number">18</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="19">
+                                        <div class="day-number">19</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="20">
+                                        <div class="day-number">20</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="folga" data-day="21">
+                                        <div class="day-number">21</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="folga" data-day="22">
+                                        <div class="day-number">22</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="23">
+                                        <div class="day-number">23</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="24">
+                                        <div class="day-number">24</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="25">
+                                        <div class="day-number">25</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="26">
+                                        <div class="day-number">26</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="diurno" data-day="27">
+                                        <div class="day-number">27</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="28">
+                                        <div class="day-number">28</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="diurno" data-day="29">
+                                        <div class="day-number">29</div>
+                                        <div class="shift-info">Diurno: 7h às 19h</div>
+                                        <div class="location">Edifício Global</div>
+                                    </td>
+                                    <td class="folga" data-day="30">
+                                        <div class="day-number">30</div>
+                                        <div class="shift-info">Folga</div>
+                                    </td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                    <td class="empty"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sistema de Escalas de Plantões. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
